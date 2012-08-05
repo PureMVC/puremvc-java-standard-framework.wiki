@@ -8,7 +8,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 Production - [Version 1.2](https://github.com/PureMVC/puremvc-java-standard-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
-* [Haxe](http://en.wikipedia.org/wiki/Haxe)
+* [Java](http://en.wikipedia.org/wiki/Java_(programming_language\))
 
 ## Utilities
 * [Async Command](https://github.com/PureMVC/puremvc-haxe-util-asynccommand/wiki)
