@@ -3,7 +3,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 
 * [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/Java/standard&desc=PureMVC%20API%20Docs:%20PureMVC%20Standard%20for%20Java)
 * [Discussion](http://forums.puremvc.org/index.php?board=59.0)
-* [Demo: Login](https://github.com/PureMVC/puremvc-java-demo-login/wiki)
+* [Demo: J2ME Login](https://github.com/PureMVC/puremvc-java-demo-j2me-login/wiki)
 
 ## Status
 Production - [Version 1.2](https://github.com/PureMVC/puremvc-java-standard-framework/blob/master/version.txt)
